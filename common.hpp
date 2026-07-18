@@ -18,11 +18,9 @@
 #include <vector>
 #include <fcntl.h>
 #include <unistd.h>
-// Общие типы и  функции проекта
 namespace ooc {
 namespace fs = std::filesystem;
 
-// Запрещает компилятору добавлять скрытые байты выравнивания
 #pragma pack(push, 1)
 
 // Исходное ориентированное ребро из CSV
